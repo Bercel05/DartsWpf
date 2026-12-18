@@ -12,5 +12,12 @@
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
         <DataGrid x:Name="dataGrid" Grid.Column="1"/>
+        <StackPanel>
+            <Image x:Name="kep" Width="200" />
+            <Label x:Name="nev" Content="Játékos neve" FontSize="20"></Label>
+            <Button Content="Új Játékos" Click="uj" Margin="5"></Button>
+            <Button Content="Játékos Törlése" Click="torles" Margin="5"></Button>
+            <Button Content="Játékos Módosítása" Click="modositas" Margin="5"></Button>
+        </StackPanel>
     </Grid>
 </Window>
